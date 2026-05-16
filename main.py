@@ -12,11 +12,8 @@ library = {
     "Автор1": [
         Book(title="Книга1", author="Автор1", pages=150),
         Book(title="Книга2", author="Автор1", pages=200),
-    ],
-    "Автор2": [
-        Book(title="Книга3", author="Автор2", pages=120),
-        Book(title="Книга4", author="Автор2", pages=180),
-    ],
+    ]
+
 }
 def valldate(author: str, pages: int):
     if (not 3 <= len(author) <= 30) or (pages < 10):
